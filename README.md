@@ -48,6 +48,7 @@ If you have any questions or want to reach out, visit [flocode.dev](https://floc
 | [HandCalc](https://github.com/connorferster/handcalcs) | Render Python math in human-readable form using LaTeX | Calculation Tools |
 | [CalcTree](https://www.calctree.com/product/api) | Control and automate your calculations via API | Calculation Tools |
 | [forallpeople](https://connorferster.github.io/forallpeople/) | Units-aware calculations with dimensional consistency | Calculation Tools |
+| [CalcBasis](https://pypi.org/project/calcbasis/) | Engineering calculations with unit checks, applicability checks and cited sources | Calculation Tools |
 | [CadQuery](https://cadquery.readthedocs.io/) | Script-based parametric CAD modeling | 3D Modelling / CAD |
 | [Compas](https://compas.dev) | Computational design framework | 3D Modelling / CAD |
 | [exdxf](https://github.com/mozman/ezdxf) | Read, modify, and create new DXF drawings | 3D Modelling / CAD |
